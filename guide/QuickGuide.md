@@ -2,11 +2,11 @@ Quick Guide
 ===========
 
 * [[Overview]]
-* [[CreatePlot|Creating A Plot]]
-* [[ManagingTitle|Managing Titles]]
-* [[ManagingAxis|Managing Axes]]
-* [[ManagingLayer|Managing layers]]
-* [[ManagingGraph|Managing Graphs]]
-* [[ManagingAnnotation|Managing Annotations]]
-* [[ExportingPlot|Exporting A Plot]]
+* [[Creating A Plot|CreatePlot]]
+* [[Managing Titles|ManageTitle]]
+* [[Managing Axes|ManageAxis]]
+* [[Managing layers|ManageLayer]]
+* [[Managing Graphs|ManageGraph]]
+* [[Managing Annotations|ManageAnnotation]]
+* [[Exporting A Plot|ExportPlot]]
   
