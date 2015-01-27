@@ -20,6 +20,22 @@ This figure summarize the main features of the plot packages. Additional feature
   * Legend
 * Extra Margin: the blank area arround the margin
 
-## The Class Diagram
+## The Stucture
+
+[[jplot2d-structure.png]]
+
+### model
+The model describe what the plot should be. There is many plot element for user to build models.
+
+### Environment
+The environment is a controller. It intercept commands and track changes of model, and demand renderer to generate products.
+
+### Renderer
+The renderer can produce product according to the model. There are several renderers can produce png, pdf, and images. The most important renderer is AsyncImageRenderer. It can produce BufferedImages and notify Swing or SWT component to display it.
+
+### GUI Component
+The GUI component displaies rendered images, and handel user interactions. There are 2 Components available, Swing and SWT.
+
+## The Class Diagram of Model
 
 [[jplot2d-uml.png]]
