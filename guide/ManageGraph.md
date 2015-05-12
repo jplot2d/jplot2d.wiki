@@ -1,11 +1,24 @@
 Managing graphs
 ===============
 
+There is 3 kind of graphs
+
+  * XYGraph, to display X/Y chart.
+  * ImageGraph, to display a pseudo-color image. Its data is a single band intensity values.
+  * RGBImageGraph, to display a 3-bands data and map them to RGB colors.
+
+Every kind of graph has its special properties, see
+
+  * [[Managing XY Graphs|ManageXYGraph]]
+  * [[Managing Image Graphs|ManageImageGraph]]
+  * [[Managing RGB Image Graphs|ManageRGBImageGraph]]
+
 ## Creating a graph
 
 A 2d graph can be created with 2 double array
 
 Java
+
 ```java
 ElementFactory ef = ElementFactory.getInstance();
 
@@ -15,7 +28,8 @@ XYGraph graph = ef.createXYGraph(x, y)
 ```
 
 Jython
-```puthon
+
+```python
 x = 0,1,2,3
 y = 0,2,1,4
 graph = xygraph(x, y)
@@ -24,11 +38,13 @@ graph = xygraph(x, y)
 ## Adding a graph to a layer
 
 Java
+
 ```java
 layer.addGraph(graph)
 ```
 
 Jython
+
 ```python
 layer.addGraph(graph)
 ```
@@ -38,11 +54,13 @@ layer.addGraph(graph)
 All graphs can be retrieved from a layer.
 
 Java
+
 ```java
 Graph[] graphs = layer.getGraphs();
 ```
 
 Jython
+
 ```python
 graphs = layer.graphs
 ```
@@ -50,11 +68,13 @@ graphs = layer.graphs
 A single graph can be retrieved from a layer by its index.
 
 Java
+
 ```java
 Graph graph = layer.getGraph(index);
 ``` 
 
 Jython
+
 ```python
 graph = layer.getGraph(index)
 ```
@@ -64,6 +84,7 @@ graph = layer.getGraph(index)
 A graph can be set invisible or visible.
 
 Java
+
 ```java
 // invisble
 graph.setVisible(false);
@@ -72,6 +93,7 @@ graph.setVisible(true);
 ```
 
 Jython
+
 ```python
 # invisible
 graph.visible = 0
@@ -84,11 +106,13 @@ graph.visible = 1
 A graph can be removed from a layer.
 
 Java
+
 ```java
 layer.removeGraph(graph)
 ```
 
 Jython
+
 ```python
 layer.removeGraph(graph)
 ```
