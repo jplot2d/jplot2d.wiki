@@ -3,15 +3,15 @@ Managing graphs
 
 There is 3 kind of graphs
 
-  * XYGraph, to display X/Y chart.
-  * ImageGraph, to display a pseudo-color image. Its data is a single band intensity values.
-  * RGBImageGraph, to display a 3-bands data and map them to RGB colors.
+  * __XYGraph__, to display X/Y chart.
+  * __ImageGraph__, to display a pseudo-color image. Its data is a single band intensity values.
+  * __RGBImageGraph__, to display a 3-bands data and map them to RGB colors.
 
 Every kind of graph has its special properties, see
 
-  * [[Managing XY Graphs|ManageXYGraph]]
-  * [[Managing Image Graphs|ManageImageGraph]]
-  * [[Managing RGB Image Graphs|ManageRGBImageGraph]]
+  * [[Managing XY Graphs | ManageXYGraph]]
+  * [[Managing Image Graphs | ManageImageGraph]]
+  * [[Managing RGB Image Graphs | ManageRGBImageGraph]]
 
 ## Creating a graph
 

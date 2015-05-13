@@ -173,7 +173,7 @@ plot.removeYAxis(axis)
 | minorTickHeight | the height of the minor ticks |
 | tickLineWidth | the line width for ticks and minor ticks |
 | labelVisible | show/hide labels |
-| labelSide | the size of the labels, can be INWARD, OUTWARD |
+| labelSide | the size of the labels, can be `INWARD`, `OUTWARD` |
 | labelOrientation | the orientation of the labels, can be `HORIZONTAL`, `VERTICAL` |
 | labelColor | the color of the labels |
 

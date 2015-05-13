@@ -7,6 +7,8 @@ Quick Guide
 * [[Managing Axes|ManageAxis]]
 * [[Managing layers|ManageLayer]]
 * [[Managing Graphs|ManageGraph]]
+  * [[Managing XY Graphs | ManageXYGraph]]
 * [[Managing Annotations|ManageAnnotation]]
+* [[Managing Subplots | ManageSubplot]]
 * [[Exporting A Plot|ExportPlot]]
   

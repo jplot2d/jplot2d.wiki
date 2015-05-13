@@ -1,6 +1,6 @@
 ## [[Examples]]
 
-The examples
+The [[examples | Examples]]
 
 ## [[Quick Guide|QuickGuide]]
 
@@ -10,6 +10,8 @@ The examples
 * [[Managing Axes|ManageAxis]]
 * [[Managing layers|ManageLayer]]
 * [[Managing Graphs|ManageGraph]]
+  * [[Managing XY Graphs | ManageXYGraph]]
 * [[Managing Annotations|ManageAnnotation]]
+* [[Managing Subplots | ManageSubplot]]
 * [[Exporting A Plot|ExportPlot]]
 
