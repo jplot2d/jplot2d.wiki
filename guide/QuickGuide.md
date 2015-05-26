@@ -8,6 +8,8 @@ Quick Guide
 * [[Managing layers|ManageLayer]]
 * [[Managing Graphs|ManageGraph]]
   * [[Managing XY Graphs | ManageXYGraph]]
+  * [[Managing Image Graphs | ManageImageGraph]]
+  * [[Managing RGB Image Graphs | ManageRGBImageGraph]]
 * [[Managing Annotations|ManageAnnotation]]
 * [[Managing Subplots | ManageSubplot]]
 * [[Exporting A Plot|ExportPlot]]
