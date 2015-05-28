@@ -15,5 +15,6 @@ The [[examples | Examples]]
   * [[Managing RGB Image Graphs | ManageRGBImageGraph]]
 * [[Managing Annotations|ManageAnnotation]]
 * [[Managing Subplots | ManageSubplot]]
+* [[Managing Legends | ManageLegend]]
 * [[Exporting A Plot|ExportPlot]]
 
