@@ -14,4 +14,5 @@ Quick Guide
 * [[Managing Subplots | ManageSubplot]]
 * [[Managing Legends | ManageLegend]]
 * [[Exporting A Plot|ExportPlot]]
+* [[Mouse Interaction]]
   
