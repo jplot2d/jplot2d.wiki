@@ -6,6 +6,7 @@ Managing titles
 Titles can be added to a plot. Every title can have its own font scale, color and position.
 
 Java
+
 ```java
 import org.jplot2d.element.*
 
@@ -26,6 +27,7 @@ plot.addTitle(copyRight);
 ```
 
 Jython
+
 ```python
 from org.jplot2d.python import *
 
@@ -40,11 +42,13 @@ p.addTitle(title(u"\u00A9 2012 jplot2d project (LGPL)", fontScale=1, color=BLUE.
 All titles can be retrieved from a plot.
 
 Java
+
 ```java
 Title[] titles = plot.getTitles();
 ```
 
 Jython
+
 ```python
 titles = plot.titles
 ```
@@ -52,33 +56,15 @@ titles = plot.titles
 A single title can be retrieved from a plot by its index.
 
 Java
+
 ```java
 Title title = plot.getTitle(index);
 ```
 
 Jython
+
 ```python
 title = plot.getTitle(index)
-```
-
-## Setting a title visible/invisible
-
-A title can be set invisible or visible.
-
-Java
-```java
-// invisble
-title.setVisible(false);
-// visible
-title.setVisible(true);
-```
-
-Jython
-```python
-# invisible
-title.visible = 0
-# visible
-title.visible = 1
 ```
 
 ## Removing a title
@@ -86,11 +72,27 @@ title.visible = 1
 A title can be removed from a plot.
 
 Java
+
 ```java
 plot.removeTitle(title)
 ```
 
 Jython
+
 ```python
 plot.removeTitle(title)
 ```
+
+## Properties
+
+| property | description |  
+|----------|-------------|
+__visible__  | show/hide the title
+__color__ | the color of title text
+__fontName__ __fontStyle__<br/>__fontSize__ __fontScale__ | the font for title text
+__position__ | the position in a plot. the position can be `FREE`, `TOPLEFT`, `TOPCENTER`, `TOPRIGHT`, `BOTTOMLEFT`, `BOTTOMCENTER`, `BOTTOMRIGHT`. The default position is `TOPCENTER `.
+__location__ | the location in the paper space of its plot. When the position is not `FREE`, the location is calculated by the layout director of its plot.
+__HAlign__ | the horizontal alignment. The alignment can be `LEFT`, `CENTER`, or `RIGHT`. When the position is not `FREE`, the align is calculated by the layout director of its plot.
+__VAlign__ | the vertical alignment. The alignment can be `TOP`, `MIDDLE`, or `BOTTOM`. When the position is not `FREE`, the align is calculated by the layout director of its plot.
+__gapFactor__ | the ratio of gap to its height. The default value is `1/4`. The gap is under the title when its position is TOPxxx, The gap is above the title when its position is BOTTOMxxx.
+__movable__ | controll if the component is movable by mouse dragging. By default, a title is immovable.

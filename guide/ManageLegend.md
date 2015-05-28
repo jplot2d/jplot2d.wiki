@@ -31,7 +31,7 @@ __VAlign__ | the vertical alignment. The alignment can be `TOP`, `MIDDLE`, or `B
 __columns__ | the number of columns to arrange the legend items. When the position is not `FREE`, the columns is calculated by the layout director of its plot.
 __rowSpacingFactor__ |  the row spacing factor. The row spacing is factor * row height. The default factor is `0.125`.
 __borderVisible__ | show/hide the legend border. By default, the legend border is visible.
-__movable__ | controll if the component is movable by mouse dragging.
+__movable__ | controll if the component is movable by mouse dragging. By default, a legend is movable.
 
 ## Legend items
 
