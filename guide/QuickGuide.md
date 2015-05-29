@@ -10,7 +10,7 @@ Quick Guide
   * [[Managing XY Graphs | ManageXYGraph]]
   * [[Managing Image Graphs | ManageImageGraph]]
   * [[Managing RGB Image Graphs | ManageRGBImageGraph]]
-* [[Managing Annotations|ManageAnnotation]]
+* [[Managing Annotations]]
 * [[Managing Subplots | ManageSubplot]]
 * [[Managing Legends | ManageLegend]]
 * [[Exporting A Plot|ExportPlot]]
