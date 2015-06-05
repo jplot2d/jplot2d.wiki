@@ -187,7 +187,7 @@ plot.removeYAxis(axis)
 | __fontName__  | the font name of the title text |
 | __fontStyle__ | the font style of the title text |
 | __fontSize__ | the font size of the title text |
-| __fontScale__ | the scale apply to the font size of axis when font size of title is `NaN` |
+| __fontScale__ | the scale apply to the font size of axis when font size of title is `NaN`. the default scale is `1.5` |
 | __text__| the title text |
 
 
