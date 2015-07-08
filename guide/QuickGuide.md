@@ -13,6 +13,7 @@ Quick Guide
 * [[Managing Annotations]]
 * [[Managing Subplots | ManageSubplot]]
 * [[Managing Legends | ManageLegend]]
+* [[Managing Colorbars]]
 * [[Exporting A Plot|ExportPlot]]
 * [[Mouse Interaction]]
   
