@@ -92,6 +92,7 @@ __color__ | the color of title text
 __fontName__ __fontStyle__<br/>__fontSize__ __fontScale__ | the font for title text
 __position__ | the position in a plot. the position can be `FREE`, `TOPLEFT`, `TOPCENTER`, `TOPRIGHT`, `BOTTOMLEFT`, `BOTTOMCENTER`, `BOTTOMRIGHT`. The default position is `TOPCENTER `.
 __location__ | the location in the paper space of its plot. When the position is not `FREE`, the location is calculated by the layout director of its plot.
+__text__ | the text to be displayed. The text can be multi-line, splited by \n. The string of every line can be in TeX-like syntax. 
 __HAlign__ | the horizontal alignment. The alignment can be `LEFT`, `CENTER`, or `RIGHT`. When the position is not `FREE`, the align is calculated by the layout director of its plot.
 __VAlign__ | the vertical alignment. The alignment can be `TOP`, `MIDDLE`, or `BOTTOM`. When the position is not `FREE`, the align is calculated by the layout director of its plot.
 __gapFactor__ | the ratio of gap to its height. The default value is `1/4`. The gap is under the title when its position is TOPxxx, The gap is above the title when its position is BOTTOMxxx.

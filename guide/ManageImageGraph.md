@@ -33,7 +33,7 @@ Java
 ElementFactory ef = ElementFactory.getInstance();
 
 byte[] b2d = new byte[][] {{0,1,2,3}, {1,2,3,4}, {2,3,4,5}};
-XYGraph graph = ef.createXYGraph(ByteDataBuffer.Array2D(b2d), 4, 3)
+ImageGraph graph = ef.createImageGraph(ByteDataBuffer.Array2D(b2d), 4, 3)
 ```
 
 Jython
@@ -45,7 +45,7 @@ graph = imagegraph(ByteDataBuffer.Array2D(a2d), 4, 3)
 
 ### with a 2d array of numbers
 
-An XY graph can be created with 2 double arrays
+An image graph can be created with 2 double arrays
 
 Java
 
@@ -53,7 +53,7 @@ Java
 ElementFactory ef = ElementFactory.getInstance();
 
 byte[] b2d = new byte[][] {{0,1,2,3}, {1,2,3,4}, {2,3,4,5}};
-XYGraph graph = ef.createXYGraph(b2d)
+ImageGraph graph = ef.createImageGraph(b2d)
 ```
 
 Jython
