@@ -13,13 +13,11 @@ Some plot compoment are movable. User can drag a component to a new location.
 
 ## Zooming and Panning
 
-Notice: On Mac OS, the ctrl key should be the meta key.
-
 ### In plot content area
 
 | behavior | description |  
 |----------|-------------|
-adaptive zooming | ctrl-click, to set proper range for all axes in the plot to show all valid data points.
+adaptive zooming | ctrl-click (meta-click on Mac OS), to set proper range for all axes in the plot to show all valid data points.
 marquee zooming | drag with mouse button 1, to select a area and zoom into it.
 wheel zooming | rotate the mouse wheel, to zoom in/out the plot.
 wheel finer zooming | ctrl-rotate the mouse wheel, to zoom in/out the plot finer.
@@ -29,7 +27,7 @@ panning | drag with mouse middle button, to pan the plot.
 
 | behavior | description |  
 |----------|-------------|
-adaptive zooming | ctrl-click, to set proper range for the axes to show all valid data points.
+adaptive zooming | ctrl-click (meta-click on Mac OS), to set proper range for the axes to show all valid data points.
 marquee zooming | drag with mouse button 1, to select a area and zoom into it  on the axis direction.
 wheel zooming | rotate the mouse wheel, to zoom in/out the plot  on the axis direction.
 wheel finer zooming | ctrl-rotate the mouse wheel, to zoom in/out the plot finer on the axis direction.
