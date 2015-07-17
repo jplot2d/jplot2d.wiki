@@ -37,3 +37,7 @@ panning | drag with mouse middle button, to pan the plot on the axis direction.
 
 Press down the shift key, a crosshair will appear to show the coordinates.
 Moving mouse while holding the shift key, the coordinates will update continuously.
+
+## Adjust Gain/Bias
+
+Move mouse pointer into a colorbar, 2 sliders will show on the axes of the colorbar. The upper/left slider is for gain, the right/bottom slider is for bias. The slider value is shown in a tooltip while dragging.
